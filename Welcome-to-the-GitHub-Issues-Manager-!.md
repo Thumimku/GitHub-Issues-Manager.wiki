@@ -1,6 +1,3 @@
-Welcome to the GitHub-Issues-Manager !
-***
-
 First run service.bal to initiate the service
 
 Type following command in the terminal:- 
